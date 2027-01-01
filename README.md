@@ -1,7 +1,7 @@
 
 <!-- HERO BANNER: change the text or colour here -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Patro%20Suneel&fontSize=52&fontColor=ffffff&fontAlignY=38" alt="Patro Suneel" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Patro%20Suneel&fontSize=52&fontColor=ffffff&fontAlignY=38" alt="PATRO SUNEEL" width="100%" />
 </p>
 
 <!-- TYPING ANIMATION: lines are separated by ; and spaces are written as + -->
